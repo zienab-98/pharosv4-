@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pharos
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PHAROS_TOKEN        # protects every POST (reset, ingest, frames). Set a long random value.
+        sync: false
+      - key: PHAROS_LLM          # "1" + ANTHROPIC_API_KEY enables the tool-calling LLM reviewer
+        value: "0"
+      - key: ANTHROPIC_API_KEY
+        sync: false

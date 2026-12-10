@@ -1,0 +1,7 @@
+__pycache__/
+*.db*
+snapshots/*.jpg
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+.env
+.venv/
